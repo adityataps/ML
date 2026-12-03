@@ -4,8 +4,10 @@
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/notebooks/Neural Networks - Zero to Hero (Karpathy)/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/notebooks/Neural Networks - Zero to Hero (Karpathy)/.venv" />
     </content>
-    <orderEntry type="jdk" jdkName="~/Local/Dev/Repos/ML/.venv" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="~/Local/Documents/Dev/Repos/dev/ML/notebooks/Neural Networks - Zero to Hero (Karpathy)/.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>

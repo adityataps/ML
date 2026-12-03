@@ -1,1 +1,5 @@
 micrograd
+numpy
+matplotlib
+graphviz
+pytorch
