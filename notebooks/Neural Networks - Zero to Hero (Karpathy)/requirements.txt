@@ -2,4 +2,4 @@ micrograd
 numpy
 matplotlib
 graphviz
-pytorch
+torch
